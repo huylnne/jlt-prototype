@@ -1,0 +1,7 @@
+{
+  "name": "JLT",
+  "description": "An immersive audio learning application with AI-powered quizzes, relax mode, and spaced repetition.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

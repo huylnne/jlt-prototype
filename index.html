@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JLT</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Nunito', 'sans-serif'],
+            },
+            colors: {
+              brand: {
+                50: '#f4f9f0',
+                100: '#e4efe3', // Sage (Cards)
+                200: '#cce3ca',
+                300: '#a6cfa3',
+                400: '#7db678',
+                500: '#4e7c29', // Olive Primary
+                600: '#3d6320',
+                700: '#304d1a',
+                900: '#1a3c1e', // Dark Forest Text
+              },
+              jlt: {
+                cream: '#fcfdf7',
+                sage: '#e4efe3',
+                peach: '#f5dcb8',
+                dark: '#1a3c1e',
+                gray: '#6b7c6b'
+              },
+              slate: {
+                50: '#fcfdf7', // Mapping slate-50 to cream
+                100: '#f4f9f0',
+                200: '#e4efe3',
+                300: '#cce3ca',
+                400: '#9ab09a',
+                500: '#6b7c6b',
+                600: '#4e7c29',
+                700: '#3d6320',
+                800: '#304d1a', // Dark green cards if needed
+                900: '#1a3c1e', // Deep forest
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      /* Custom scrollbar for webkit */
+      ::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #fcfdf7; 
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #cce3ca; 
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #4e7c29; 
+      }
+      
+      @keyframes floatUpFade {
+        0% { opacity: 0; transform: translate(-50%, 20px) scale(0.5); }
+        20% { opacity: 1; transform: translate(-50%, -20px) scale(1.2); }
+        80% { opacity: 1; transform: translate(-50%, -80px) scale(1); }
+        100% { opacity: 0; transform: translate(-50%, -150px) scale(0.8); }
+      }
+      .animate-float-exp {
+        animation: floatUpFade 1.5s ease-out forwards;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.30.0",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.554.0",
+    "recharts": "https://aistudiocdn.com/recharts@^3.4.1",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react-router-dom": "https://aistudiocdn.com/react-router-dom@^7.9.6"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-jlt-cream text-jlt-dark font-sans antialiased overflow-hidden">
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
